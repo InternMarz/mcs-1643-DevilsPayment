@@ -7,24 +7,11 @@
 
 <br>
 
-#### Questions for tutorial assignments: (remove this section for projects)
-**Which tutorial is this? **
-
-**1. Did you make any additions beyond the tutorial requirements? If so, what?**
-> &nbsp;
-><i>(let me know what to look for, any additional keys to use, etc.)</i>   
-> &nbsp;
-
-**2. Did anything give you particular trouble?
-> &nbsp;
-><i>(If something in your assignment doesn't work or you think part of the tutorial can be improved, explain here)</i>   
-> &nbsp;
-
 #### Questions for projects: (remove this section for tutorial assignments)
 **1. What are the controls to your game? How do we play?**   
 
 > &nbsp;
-><i>(art, music, etc. Just tell us where you got it, link it here)</i>   
+><i>(Move left, right, and up with keys (wad), shoot with left-click, and use sheild ability by pressing left-shift.)</i>   
 > &nbsp;
  
 
@@ -32,7 +19,7 @@
 **2. What creative additions/enhancements did you make? How can we find them?**   
 
 > &nbsp;
-><i>(If you don't tell us how to experience them, we could easily miss them.)</i>   
+><i>(I created a glow effect for one enemy, added muisc for certain areas, and created two serperate game endings.)</i>   
 > &nbsp;
  
 
@@ -40,7 +27,17 @@
 **3. Any assets used that you didn't create yourself?**   
 
 > &nbsp;
-><i>(art, music, etc. Just tell us where you got it, link it here)</i>   
+><i>(
+> https://assetstore.unity.com/packages/2d/characters/pixel-adventure-1-155360
+> https://assetstore.unity.com/packages/2d/characters/warped-caves-103250
+> https://assetstore.unity.com/packages/2d/characters/pixel-units-spum-bundle-pack-basic-192104
+> https://assetstore.unity.com/packages/2d/environments/platformer-set-150023
+> https://assetstore.unity.com/packages/2d/environments/dungeon-tale-fantasy-rpg-sprites-fx-tileset-296458
+> https://assetstore.unity.com/packages/2d/environments/pixel-art-padlock-pack-animated-271550
+> https://assetstore.unity.com/packages/2d/environments/robot-shooting-game-sprite-free-93902
+> https://assetstore.unity.com/packages/2d/gui/violet-themed-ui-235559
+> https://assetstore.unity.com/packages/tools/gui/easy-transitions-225607
+> )</i>   
 > &nbsp;
  
 
@@ -48,7 +45,7 @@
 **4. Did you receive help from anyone outside this class or from anyone in this class that is not in a group with you?**   
 
 > &nbsp;
-><i>(list their names and what they helped with)</i>   
+><i>(no)</i>   
 > &nbsp;
  
 
@@ -56,7 +53,8 @@
 **5. Did you get help from any AI Code Assistants?**   
 
 > &nbsp;
-><i>(Including things like Chat-GPT, Copilot, etc. Tell us which .cs file to look in for the citation and describe what you learned)</i>   
+><i>(The following is a link to every script used and created by chat-gpt
+> https://chatgpt.com/share/693718c2-0b54-8001-a751-a13eede33b59)</i>   
 > &nbsp;
  
 
@@ -64,7 +62,7 @@
 **6. Did you get help from any online websites, videos, or tutorials?**   
 
 > &nbsp;
-><i>(link them here)</i>   
+><i>(the unity website)</i>   
 > &nbsp;
  
 
@@ -72,7 +70,7 @@
 **7. What trouble did you have with this project?**   
 
 > &nbsp;
-><i>(Even if you didn't complete the project, you can still get partial credit if you tell us about why it's incomplete.)</i>   
+><i>(My core game mechanics won't function properly making the rest of the game hard to display.)</i>   
 > &nbsp;
  
 
