@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 777063254301647358}
   - component: {fileID: 1271416004136935350}
   - component: {fileID: 6279238010876635640}
-  - component: {fileID: 877287828185012029}
   m_Layer: 0
   m_Name: 'EnemyProjectile '
   m_TagString: Untagged
@@ -28,14 +27,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 376427685068590098}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0.7071068, w: -0.7071068}
+  m_LocalRotation: {x: 0.18301274, y: 0.18301274, z: 0.6830127, w: 0.6830127}
   m_LocalPosition: {x: -0.07568949, y: 0.9, z: 0.04}
   m_LocalScale: {x: 1.8303456, y: 3.0454006, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7236217876232933982}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 30, z: 90}
 --- !u!212 &777063254301647358
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -74,8 +73,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1280171283
+  m_SortingLayer: 1
   m_SortingOrder: 100
   m_Sprite: {fileID: 21300000, guid: 2dc3e318c1ed8b14cb12e0a6b5a49a67, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -160,20 +159,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
---- !u!114 &877287828185012029
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 376427685068590098}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3b68f819c636a6543a2f3b125dc23866, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Speed: 10
-  Damage: 1
 --- !u!1 &4702186631777473901
 GameObject:
   m_ObjectHideFlags: 0
