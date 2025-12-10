@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7180153980252265526}
   - component: {fileID: 8265928062068982554}
-  - component: {fileID: 6710623770346988029}
+  - component: {fileID: -1226015303351686772}
   m_Layer: 0
   m_Name: Triangle
   m_TagString: Untagged
@@ -26,13 +26,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 637095742000410787}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 82.08622, y: -0.27771878, z: 0.048741177}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
 --- !u!212 &8265928062068982554
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -85,7 +85,7 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &6710623770346988029
+--- !u!114 &-1226015303351686772
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -94,8 +94,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 637095742000410787}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3b68f819c636a6543a2f3b125dc23866, type: 3}
+  m_Script: {fileID: 11500000, guid: aeba2adac37a362409546825f0f52d02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Speed: 10
-  Damage: 1
+  projectilePrefab: {fileID: 0}
+  firePoint: {fileID: 0}
+  detectionRange: 15
+  fireCooldown: 1.2
+  ammo: 30
+  playerTag: Player
